@@ -43,7 +43,7 @@ function GoogleLogin({ onLogin }) {
 const METHODS = ['MBank', 'O!Деньги', 'Элкарт', 'Visa / Mastercard']
 const STATUS = { pending: 'ожидает', done: 'выполнена', rejected: 'отклонена' }
 
-// Пополнить / Выплаты: заявка уходит администратору (server/admin), он подтверждает её
+// Пополнить / Выплаты 
 function Money({ kind, user, update }) {
   const [amount, setAmount] = useState('')
   const [method, setMethod] = useState(METHODS[0])

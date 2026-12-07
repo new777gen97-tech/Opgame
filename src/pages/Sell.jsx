@@ -6,7 +6,7 @@ import { api, money, resizeImage } from '../api.js'
 import Ico from '../components/Ico.jsx'
 import ProductCard from '../components/ProductCard.jsx'
 
-// Создание товара: игра → раздел → регион, цена, скидка, фото и описание
+
 export default function Sell() {
   const { games, pages, defaultTabs, regions } = useCatalog()
   const { user, ready } = useAuth()

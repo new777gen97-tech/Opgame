@@ -4,7 +4,7 @@ import { api, getToken, setToken } from './api.js'
 const Ctx = createContext(null)
 export const useAuth = () => useContext(Ctx)
 
-// Профили хранятся на сервере. Вход: Google отдаёт токен, сервер его проверяет и выдаёт нашу сессию.
+
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null)
   const [ready, setReady] = useState(!getToken())

@@ -3,8 +3,8 @@ import { useNavigate } from 'react-router-dom'
 import { banners } from '../icons.js'
 import { useCatalog } from '../catalog.jsx'
 
-// Бесконечная карусель: после последнего баннера первый заезжает справа налево.
-// Листается сама каждые 4 секунды, есть стрелки, точки и свайп/перетаскивание.
+
+
 export default function Banner() {
   const { games } = useCatalog()
   const n = banners.length

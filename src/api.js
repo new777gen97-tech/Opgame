@@ -1,7 +1,7 @@
-// Общие функции для работы с серверным API
+
 export const API = (import.meta.env.VITE_API_URL || 'http://localhost:4000').replace(/\/$/, '')
 
-// Единственное, что нужно помнить браузеру кроме темы, — токен входа
+
 const TOKEN_KEY = 'opgame_token'
 export const getToken = () => { try { return localStorage.getItem(TOKEN_KEY) } catch { return null } }
 export const setToken = (t) => {
@@ -28,13 +28,13 @@ export async function api(path, { method = 'GET', body } = {}) {
   return data
 }
 
-// адрес картинки: с сервера (/uploads/..., /thumbs/...) или внешний (аватар Google, data:)
+
 export const img = (u) => (!u ? '' : u.startsWith('/') ? API + u : u)
 
 export const fmt = (n) => Number(n).toLocaleString('ru-RU')
 export const money = (n) => `${fmt(n)} сом`
 
-// Уменьшаем фото перед отправкой на сервер (по длинной стороне)
+
 export function resizeImage(file, max = 1600, quality = 0.92, square = false) {
   return new Promise((resolve, reject) => {
     const im = new Image()
