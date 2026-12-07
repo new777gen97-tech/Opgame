@@ -1,0 +1,1278 @@
+{
+ "currency": "сом",
+ "games": [
+  {
+   "id": 0,
+   "name": "Roblox",
+   "letter": "R",
+   "color": "#6cf21b"
+  },
+  {
+   "id": 1,
+   "name": "GTA",
+   "letter": "G",
+   "color": "#c23bd4"
+  },
+  {
+   "id": 2,
+   "name": "Fortnite",
+   "letter": "F",
+   "color": "#5b2dff"
+  },
+  {
+   "id": 3,
+   "name": "PUBG Mobile",
+   "letter": "P",
+   "color": "#2d7a2f"
+  },
+  {
+   "id": 4,
+   "name": "PlayStation",
+   "letter": "PS",
+   "color": "#0a2a8a"
+  },
+  {
+   "id": 5,
+   "name": "Steam",
+   "letter": "S",
+   "color": "#1a4a6e"
+  },
+  {
+   "id": 6,
+   "name": "Telegram",
+   "letter": "T",
+   "color": "#2aa5e8"
+  },
+  {
+   "id": 7,
+   "name": "Brawl Stars",
+   "letter": "B",
+   "color": "#2a6b1e"
+  },
+  {
+   "id": 8,
+   "name": "TikTok",
+   "letter": "♪",
+   "color": "#111"
+  },
+  {
+   "id": 9,
+   "name": "Standoff 2",
+   "letter": "S2",
+   "color": "#7a2a2a"
+  },
+  {
+   "id": 10,
+   "name": "EA Sports",
+   "letter": "EA",
+   "color": "#1a8a3a"
+  },
+  {
+   "id": 11,
+   "name": "Genshin",
+   "letter": "Ge",
+   "color": "#6b8ae0"
+  },
+  {
+   "id": 12,
+   "name": "Xbox",
+   "letter": "X",
+   "color": "#107c10"
+  },
+  {
+   "id": 13,
+   "name": "Free Fire",
+   "letter": "FF",
+   "color": "#ff8a1e"
+  },
+  {
+   "id": 14,
+   "name": "Discord",
+   "letter": "D",
+   "color": "#5865f2"
+  },
+  {
+   "id": 15,
+   "name": "Minecraft",
+   "letter": "M",
+   "color": "#6b8e23"
+  },
+  {
+   "id": 16,
+   "name": "Dota 2",
+   "letter": "D2",
+   "color": "#8a1a1a"
+  },
+  {
+   "id": 17,
+   "name": "Call of Duty",
+   "letter": "CD",
+   "color": "#222"
+  },
+  {
+   "id": 18,
+   "name": "Clash of Clans",
+   "letter": "CC",
+   "color": "#1a3a8a"
+  },
+  {
+   "id": 19,
+   "name": "World of Warcraft",
+   "letter": "W",
+   "color": "#b8860b"
+  },
+  {
+   "id": 20,
+   "name": "Mobile Legends",
+   "letter": "ML",
+   "color": "#6a35c9"
+  },
+  {
+   "id": 21,
+   "name": "Counter-Strike 2",
+   "letter": "CS",
+   "color": "#1a2a5a"
+  },
+  {
+   "id": 22,
+   "name": "Car Parking Multiplayer",
+   "letter": "CP",
+   "color": "#4a7fb0"
+  },
+  {
+   "id": 23,
+   "name": "Clash Royale",
+   "letter": "CR",
+   "color": "#2a9fd6"
+  }
+ ],
+ "cats": [
+  "Все",
+  "Opgame",
+  "Донат",
+  "Подписки",
+  "Пополнение баланса",
+  "Ключи",
+  "Аккаунты",
+  "Предметы",
+  "Услуги",
+  "Другое",
+  "Игровая валюта"
+ ],
+ "subs": [
+  "Робуксы",
+  "Ключи",
+  "В-баксы",
+  "Пополнение",
+  "UC",
+  "Подписка",
+  "Подарочные карты",
+  "Предметы",
+  "Акции",
+  "Аккаунты",
+  "Услуги",
+  "Монеты",
+  "Голда",
+  "Премиум"
+ ],
+ "defaultTabs": [
+  "Акции",
+  "Валюта",
+  "Аккаунты",
+  "Буст",
+  "Промоакции",
+  "Другое",
+  "Услуги",
+  "Друзья",
+  "Дизайн"
+ ],
+ "regions": [
+  "Любой",
+  "Global",
+  "Кыргызстан",
+  "СНГ",
+  "Россия",
+  "Казахстан",
+  "Турция",
+  "США",
+  "Европа"
+ ],
+ "pages": {
+  "Roblox": {
+   "type": "amount",
+   "banner": "robloxBanner",
+   "card": "robloxCard",
+   "aspect": 1.3285,
+   "title": "Робуксы Roblox",
+   "tabs": [
+    "Робуксы",
+    "Предметы",
+    "Аккаунты",
+    "Буст",
+    "Игровая валюта",
+    "Услуги",
+    "Подписки",
+    "Roblox Studio",
+    "Другое",
+    "Скины",
+    "Дизайн",
+    "Аренда",
+    "VIP сервера",
+    "Группы"
+   ],
+   "selects": [
+    {
+     "label": "Способ получения",
+     "options": [
+      "Промокод"
+     ]
+    },
+    {
+     "label": "Регион",
+     "options": [
+      "Global"
+     ]
+    }
+   ],
+   "options": [
+    "50 робуксов",
+    "100 робуксов",
+    "200 робуксов",
+    "500 робуксов",
+    "1000 робуксов"
+   ],
+   "cardNums": [
+    "50",
+    "100",
+    "200",
+    "500",
+    "1000"
+   ],
+   "prices": [
+    149,
+    289,
+    569,
+    1399,
+    2790
+   ],
+   "unit": "робуксов (промокодом)",
+   "num": {
+    "left": 5.7,
+    "cy": 76.7,
+    "fs": 15.8
+   },
+   "un": {
+    "left": 5.5,
+    "cy": 91.1,
+    "fs": 5.9,
+    "fw": 700
+   }
+  },
+  "GTA": {
+   "type": "gta",
+   "banner": "gtaBanner",
+   "card": "gtaCard",
+   "aspect": 1.3394,
+   "title": "GTA 6",
+   "side": [
+    "GTA",
+    "PlayStation",
+    "Xbox"
+   ],
+   "tabs": [
+    "Ключи",
+    "Аккаунты",
+    "Другое",
+    "Аренда",
+    "Услуги"
+   ],
+   "platforms": [
+    "PlayStation",
+    "Xbox"
+   ],
+   "regions": [
+    "Турция",
+    "Украина",
+    "Польша",
+    "Индия"
+   ],
+   "editions": [
+    "Standard Edition",
+    "Ultimate Edition"
+   ],
+   "prices": [
+    7799,
+    9699
+   ]
+  },
+  "Fortnite": {
+   "type": "none",
+   "banner": "fortniteBanner",
+   "title": "В-баксы Fortnite",
+   "tabs": [
+    "В-баксы",
+    "Подарки",
+    "Отряд Fortnite",
+    "Аккаунты",
+    "Наборы",
+    "Пропуск",
+    "Буст",
+    "Услуги",
+    "Другое",
+    "Предметы",
+    "Аренда",
+    "Twitch Drops",
+    "Дизайн",
+    "PvE-режим"
+   ]
+  },
+  "PUBG Mobile": {
+   "type": "amount",
+   "banner": "pubgBanner",
+   "card": "pubgCard",
+   "aspect": 1.3191,
+   "title": "UC PUBG Mobile",
+   "tabs": [
+    "UC",
+    "Аккаунты",
+    "Metro Royale",
+    "Акции",
+    "Сопровождение",
+    "Аренда",
+    "Популярность",
+    "Другое",
+    "Буст",
+    "Brainrot Royale",
+    "Услуги",
+    "Дизайн"
+   ],
+   "selects": [
+    {
+     "label": "Способ получения",
+     "options": [
+      "ID игрока"
+     ]
+    }
+   ],
+   "options": [
+    "60 UC",
+    "120 UC",
+    "325 UC",
+    "660 UC",
+    "1800 UC"
+   ],
+   "cardNums": [
+    "60",
+    "120",
+    "325",
+    "660",
+    "1800"
+   ],
+   "prices": [
+    84,
+    165,
+    439,
+    869,
+    2290
+   ],
+   "unit": "UC",
+   "num": {
+    "left": 5.8,
+    "cy": 75.8,
+    "fs": 15.8
+   },
+   "un": {
+    "left": 5.5,
+    "cy": 88.3,
+    "fs": 10.5,
+    "fw": 800
+   }
+  },
+  "PlayStation": {
+   "banner": "b3playstation",
+   "card": "c3playstation",
+   "aspect": 1.3333,
+   "type": "amount",
+   "title": "Карты PlayStation",
+   "selects": [
+    {
+     "label": "Валюта",
+     "options": [
+      "Турция (TRY)"
+     ]
+    }
+   ],
+   "qtyLabel": "Сумма пополнения",
+   "tabs": [
+    "Пополнение бумажника",
+    "PS Plus",
+    "Аккаунты",
+    "Игры",
+    "Чистые аккаунты",
+    "Аренда",
+    "Услуги",
+    "EA Play",
+    "Другое"
+   ],
+   "options": [
+    "100",
+    "250",
+    "500",
+    "1000",
+    "2000"
+   ],
+   "cardNums": [
+    "100₺",
+    "250₺",
+    "500₺",
+    "1000₺",
+    "2000₺"
+   ],
+   "unit": "подарочная карта",
+   "defaultIdx": 1,
+   "prices": [
+    196,
+    489,
+    978,
+    1956,
+    3912
+   ],
+   "num": {
+    "left": 5.7,
+    "cy": 75.2,
+    "fs": 15
+   },
+   "un": {
+    "left": 5.4,
+    "cy": 91.2,
+    "fs": 7,
+    "fw": 700
+   }
+  },
+  "Steam": {
+   "type": "steam",
+   "banner": "steamBanner",
+   "card": "steamCard",
+   "aspect": 1.3333,
+   "title": "Пополнение Steam",
+   "tabs": [
+    "Пополнение баланса",
+    "Игры",
+    "Смена региона",
+    "Аккаунты",
+    "Чистые аккаунты",
+    "Услуги",
+    "Предметы",
+    "Другое",
+    "Аренда",
+    "Награды Steam"
+   ]
+  },
+  "Telegram": {
+   "banner": "btelegram",
+   "card": "ctelegram",
+   "type": "amount",
+   "aspect": 1.3333,
+   "title": "Звёзды Telegram",
+   "idFields": [
+    "Имя пользователя (@username)"
+   ],
+   "selects": [],
+   "tabs": [
+    "Звёзды",
+    "Подарки (NFT)",
+    "Премиум",
+    "Другое",
+    "Услуги",
+    "Каналы",
+    "Реклама",
+    "Юзернеймы",
+    "Группы",
+    "Аренда",
+    "Бусты",
+    "Моды",
+    "Боты",
+    "Дизайн",
+    "Стикеры"
+   ],
+   "options": [
+    "50 ★",
+    "100 ★",
+    "250 ★",
+    "500 ★",
+    "1000 ★",
+    "2500 ★"
+   ],
+   "prices": [
+    78,
+    155,
+    388,
+    775,
+    1550,
+    3875
+   ],
+   "defaultIdx": 1,
+   "note": "1 ★ = 1,55 сом"
+  },
+  "Brawl Stars": {
+   "banner": "b3brawl",
+   "card": "c3brawl",
+   "aspect": 1.3333,
+   "type": "amount",
+   "title": "Пропуски Brawl Stars",
+   "idFields": [
+    "Почта Supercell ID"
+   ],
+   "selects": [
+    {
+     "label": "Особая акция",
+     "options": [
+      "Brawl Pass"
+     ]
+    }
+   ],
+   "noQty": true,
+   "options": [
+    "Brawl Pass"
+   ],
+   "prices": [
+    929
+   ],
+   "tabs": [
+    "Акции",
+    "Аккаунты",
+    "Буст",
+    "Гемы",
+    "Промоакции",
+    "Другое",
+    "Услуги",
+    "Друзья",
+    "Дизайн"
+   ]
+  },
+  "TikTok": {
+   "banner": "b3tiktok",
+   "card": "c3tiktok",
+   "aspect": 1.3333,
+   "type": "amount",
+   "title": "Монеты TikTok",
+   "selects": [],
+   "options": [
+    "350",
+    "700",
+    "1500",
+    "3000",
+    "5000"
+   ],
+   "cardNums": [
+    "350",
+    "700",
+    "1500",
+    "3000",
+    "5000"
+   ],
+   "unit": "Coins",
+   "prices": [
+    469,
+    938,
+    2010,
+    4020,
+    6700
+   ],
+   "num": {
+    "left": 5.7,
+    "cy": 75.7,
+    "fs": 15
+   },
+   "un": {
+    "left": 5.4,
+    "cy": 89.9,
+    "fs": 6.5,
+    "fw": 700
+   },
+   "tabs": [
+    "Монеты",
+    "Продвижение",
+    "Аккаунты",
+    "Услуги",
+    "Моды",
+    "Подписки",
+    "Монтаж",
+    "Другое",
+    "Реклама",
+    "Дизайн"
+   ]
+  },
+  "Standoff 2": {
+   "type": "amount",
+   "banner": "standoffBanner",
+   "card": "standoffCard",
+   "aspect": 1.3333,
+   "title": "Голда Standoff 2",
+   "tabs": [
+    "Голда",
+    "Аккаунты",
+    "Gold Pass",
+    "Скины",
+    "Буст",
+    "Акции",
+    "Промокоды",
+    "Другое",
+    "Услуги",
+    "Кланы",
+    "Дизайн",
+    "Twitch Drops"
+   ],
+   "selects": [],
+   "options": [
+    "100 голды",
+    "250 голды",
+    "500 голды",
+    "1000 голды",
+    "2500 голды"
+   ],
+   "cardNums": [
+    "100",
+    "250",
+    "500",
+    "1000",
+    "2500"
+   ],
+   "prices": [
+    189,
+    459,
+    899,
+    1749,
+    4299
+   ],
+   "unit": "голда",
+   "num": {
+    "left": 5.4,
+    "cy": 75.5,
+    "fs": 15.5
+   },
+   "un": {
+    "left": 5.4,
+    "cy": 91.2,
+    "fs": 7.1,
+    "fw": 700
+   }
+  },
+  "EA Sports": {
+   "banner": "b3ea",
+   "card": "c3ea",
+   "aspect": 1.3333,
+   "type": "amount",
+   "title": "Наборы EA SPORTS FC Mobile",
+   "idFields": [
+    "Электронная почта"
+   ],
+   "selects": [
+    {
+     "label": "Тип",
+     "options": [
+      "Ежемесячная карта снабжения"
+     ]
+    }
+   ],
+   "noQty": true,
+   "options": [
+    "Ежемесячная карта снабжения"
+   ],
+   "prices": [
+    219
+   ],
+   "tabs": [
+    "Наборы",
+    "Points",
+    "Абонемент",
+    "Аккаунты",
+    "Буст",
+    "Другое",
+    "Промокоды",
+    "Услуги",
+    "Аккаунты с монетами",
+    "Аренда"
+   ]
+  },
+  "Genshin": {
+   "banner": "bgenshin",
+   "card": "cgenshin",
+   "type": "amount",
+   "aspect": 1.3333,
+   "title": "Кристаллы Genshin Impact",
+   "idFields": [
+    "Игровой ID"
+   ],
+   "selects": [],
+   "tabs": [
+    "Кристаллы",
+    "Аккаунты",
+    "Аккаунты с крутками",
+    "Луна",
+    "Буст",
+    "Боевой пропуск",
+    "Промокоды",
+    "Услуги",
+    "Другое",
+    "Гранулы времени",
+    "Дизайн",
+    "Аренда"
+   ],
+   "options": [
+    "60 кристаллов",
+    "330 кристаллов",
+    "1090 кристаллов",
+    "2240 кристаллов",
+    "3880 кристаллов",
+    "8080 кристаллов"
+   ],
+   "cardNums": [
+    "60",
+    "330",
+    "1090",
+    "2240",
+    "3880",
+    "8080"
+   ],
+   "unit": "кристаллов",
+   "prices": [
+    95,
+    469,
+    1499,
+    2990,
+    4990,
+    9990
+   ],
+   "num": {
+    "left": 5.7,
+    "cy": 75.5,
+    "fs": 15.5
+   },
+   "un": {
+    "left": 5.4,
+    "cy": 91.4,
+    "fs": 7.4,
+    "fw": 700
+   }
+  },
+  "Xbox": {
+   "banner": "b3xbox",
+   "card": "c3xbox",
+   "aspect": 1.3333,
+   "type": "amount",
+   "title": "Карты XBOX",
+   "selects": [
+    {
+     "label": "Валюта",
+     "options": [
+      "Турция (TRY)"
+     ]
+    }
+   ],
+   "qtyLabel": "Сумма пополнения",
+   "defaultIdx": 2,
+   "options": [
+    "50",
+    "100",
+    "300",
+    "500",
+    "1000"
+   ],
+   "cardNums": [
+    "50₺",
+    "100₺",
+    "300₺",
+    "500₺",
+    "1000₺"
+   ],
+   "unit": "подарочная карта",
+   "prices": [
+    115,
+    230,
+    689,
+    1148,
+    2297
+   ],
+   "num": {
+    "left": 5.7,
+    "cy": 75.7,
+    "fs": 15
+   },
+   "un": {
+    "left": 5.4,
+    "cy": 91.2,
+    "fs": 7,
+    "fw": 700
+   },
+   "tabs": [
+    "Пополнение баланса",
+    "Game Pass",
+    "Игры",
+    "Аккаунты",
+    "Услуги",
+    "Смена региона",
+    "Чистые аккаунты",
+    "Другое",
+    "Ubisoft+"
+   ]
+  },
+  "Free Fire": {
+   "type": "amount",
+   "banner": "freefireBanner",
+   "card": "freefireCard",
+   "aspect": 1.3333,
+   "title": "Алмазы Free Fire",
+   "idField": "Игровой ID",
+   "tabs": [
+    "Алмазы",
+    "Аккаунты",
+    "Ваучеры",
+    "Аренда",
+    "Услуги",
+    "Другое",
+    "Пропуск",
+    "Акции",
+    "Буст"
+   ],
+   "selects": [
+    {
+     "label": "Регион",
+     "options": [
+      "Россия",
+      "Беларусь",
+      "Казахстан"
+     ]
+    }
+   ],
+   "options": [
+    "110 алмазов",
+    "341 алмаз",
+    "572 алмаза",
+    "1166 алмазов",
+    "2398 алмазов"
+   ],
+   "cardNums": [
+    "100 + 10",
+    "310 + 31",
+    "520 + 52",
+    "1060 + 106",
+    "2180 + 218"
+   ],
+   "prices": [
+    82,
+    349,
+    549,
+    999,
+    1999
+   ],
+   "unit": "алмазов",
+   "num": {
+    "left": 5.4,
+    "cy": 75.7,
+    "fs": 15
+   },
+   "un": {
+    "left": 5.4,
+    "cy": 90.8,
+    "fs": 7.7,
+    "fw": 700
+   }
+  },
+  "Discord": {
+   "banner": "b3discord",
+   "card": "c3discord",
+   "aspect": 1.3333,
+   "type": "amount",
+   "title": "Discord Nitro",
+   "selects": [
+    {
+     "label": "Тип",
+     "options": [
+      "Nitro Full"
+     ]
+    },
+    {
+     "label": "Срок",
+     "options": [
+      "30 дней"
+     ]
+    }
+   ],
+   "noQty": true,
+   "options": [
+    "30 дней"
+   ],
+   "prices": [
+    949
+   ],
+   "tabs": [
+    "Nitro",
+    "Украшения",
+    "Бусты",
+    "Услуги",
+    "Другое",
+    "Подарочная ссылка",
+    "Моды",
+    "Серверы",
+    "Помощь со входом",
+    "Дизайн",
+    "Боты"
+   ]
+  },
+  "Minecraft": {
+   "banner": "b3minecraft",
+   "card": "c3minecraft",
+   "aspect": 1.3333,
+   "type": "amount",
+   "title": "Ключи Minecraft",
+   "selects": [
+    {
+     "label": "Версия",
+     "options": [
+      "Java / Bedrock"
+     ]
+    },
+    {
+     "label": "Издание",
+     "options": [
+      "Standard"
+     ]
+    }
+   ],
+   "noQty": true,
+   "options": [
+    "Standard"
+   ],
+   "prices": [
+    1669
+   ],
+   "tabs": [
+    "Лицензия",
+    "Аккаунты",
+    "Донат",
+    "Ключи",
+    "Minecoins",
+    "Валюта",
+    "Скины",
+    "Предметы",
+    "Realms",
+    "Моды",
+    "Другое",
+    "Хостинг",
+    "Сборки серверов",
+    "Drops"
+   ]
+  },
+  "Dota 2": {
+   "banner": "bdota",
+   "type": "steam",
+   "card": "steamCard",
+   "aspect": 1.3333,
+   "title": "Пополнение Steam",
+   "tabs": [
+    "Скины",
+    "Аккаунты",
+    "Буст",
+    "Аренда",
+    "Услуги",
+    "Dota+",
+    "Другое",
+    "Привязки",
+    "Темный карнавал",
+    "Боевой пропуск"
+   ]
+  },
+  "Call of Duty": {
+   "banner": "bcod",
+   "card": "ccod",
+   "type": "amount",
+   "aspect": 1.3333,
+   "title": "CP Call of Duty: Mobile",
+   "idFields": [
+    "Логин"
+   ],
+   "idLast": true,
+   "selects": [
+    {
+     "label": "Регион",
+     "options": [
+      "Доступно РФ"
+     ]
+    }
+   ],
+   "tabs": [
+    "CP",
+    "Акции",
+    "Аккаунты",
+    "Пропуск",
+    "Аренда",
+    "Буст",
+    "Другое",
+    "Услуги",
+    "Предметы"
+   ],
+   "options": [
+    "400+400 CP",
+    "160 CP",
+    "800 CP",
+    "1600 CP",
+    "4000 CP"
+   ],
+   "cardNums": [
+    "400 + 400",
+    "160",
+    "800",
+    "1600",
+    "4000"
+   ],
+   "unit": "CP",
+   "prices": [
+    529,
+    199,
+    599,
+    1099,
+    2290
+   ],
+   "num": {
+    "left": 5.6,
+    "cy": 77.1,
+    "fs": 12
+   },
+   "un": {
+    "left": 5.2,
+    "cy": 90,
+    "fs": 7.5,
+    "fw": 800
+   }
+  },
+  "Clash of Clans": {
+   "banner": "bcoc",
+   "card": "ccoc",
+   "type": "amount",
+   "aspect": 1.3333,
+   "title": "Акции Clash of Clans",
+   "idFields": [
+    "Почта Supercell ID"
+   ],
+   "selects": [
+    {
+     "label": "Особая акция",
+     "options": [
+      "Золотой пропуск"
+     ]
+    }
+   ],
+   "noQty": true,
+   "tabs": [
+    "Акции",
+    "Гемы",
+    "Аккаунты",
+    "Золото столицы",
+    "Другое",
+    "Промоакции",
+    "Кланы",
+    "Буст",
+    "Услуги"
+   ],
+   "options": [
+    "Золотой пропуск"
+   ],
+   "prices": [
+    699
+   ]
+  },
+  "World of Warcraft": {
+   "banner": "bwow",
+   "card": "cwow",
+   "type": "amount",
+   "aspect": 1.3333,
+   "title": "Тайм карты World of Warcraft",
+   "selects": [
+    {
+     "label": "Регион",
+     "options": [
+      "EU, RU"
+     ]
+    }
+   ],
+   "qtyLabel": "Время",
+   "defaultIdx": 1,
+   "tabs": [
+    "Тайм карты",
+    "Ключи",
+    "Золото",
+    "Буст",
+    "Аддоны",
+    "Аккаунты",
+    "Другое",
+    "Услуги",
+    "Предметы",
+    "Аренда",
+    "Twitch Drops",
+    "Пополнение Battle.net"
+   ],
+   "options": [
+    "30 дней",
+    "60 дней",
+    "90 дней",
+    "180 дней",
+    "360 дней"
+   ],
+   "cardNums": [
+    "30 дней",
+    "60 дней",
+    "90 дней",
+    "180 дней",
+    "360 дней"
+   ],
+   "unit": "Тайм-карта",
+   "prices": [
+    1599,
+    3099,
+    4399,
+    8299,
+    12490
+   ],
+   "num": {
+    "left": 5.7,
+    "cy": 76.6,
+    "fs": 14.5
+   },
+   "un": {
+    "left": 5.4,
+    "cy": 90.5,
+    "fs": 7.1,
+    "fw": 700
+   }
+  },
+  "Mobile Legends": {
+   "banner": "bmlbb",
+   "card": "cmlbb",
+   "type": "amount",
+   "aspect": 1.3333,
+   "title": "Алмазы MLBB",
+   "idFields": [
+    "Mobile Legends ID",
+    "Zone ID"
+   ],
+   "selects": [
+    {
+     "label": "Регион",
+     "options": [
+      "RU"
+     ]
+    }
+   ],
+   "tabs": [
+    "Алмазы",
+    "Аккаунты",
+    "Акции",
+    "Буст",
+    "Аренда",
+    "Услуги",
+    "Другое",
+    "Харизма"
+   ],
+   "options": [
+    "35 алмазов",
+    "86 алмазов",
+    "172 алмазов",
+    "257 алмазов",
+    "514 алмазов"
+   ],
+   "cardNums": [
+    "35",
+    "86",
+    "172",
+    "257",
+    "514"
+   ],
+   "unit": "алмазов",
+   "prices": [
+    64,
+    150,
+    290,
+    430,
+    850
+   ],
+   "num": {
+    "left": 5.7,
+    "cy": 75.7,
+    "fs": 15
+   },
+   "un": {
+    "left": 5.4,
+    "cy": 90.8,
+    "fs": 7.7,
+    "fw": 700
+   }
+  },
+  "Counter-Strike 2": {
+   "banner": "bcs2",
+   "type": "steam",
+   "card": "steamCard",
+   "aspect": 1.3333,
+   "title": "Пополнение Steam",
+   "tabs": [
+    "Скины",
+    "Аккаунты",
+    "Аккаунты FACEIT",
+    "Prime Status",
+    "Аренда",
+    "Услуги",
+    "Буст",
+    "Другое",
+    "Дизайн",
+    "Пропуск"
+   ]
+  },
+  "Car Parking Multiplayer": {
+   "banner": "bcarparking",
+   "type": "none",
+   "title": "Автомобили Car Parking Multiplayer",
+   "tabs": [
+    "Автомобили",
+    "Аккаунты",
+    "Игровая валюта",
+    "Услуги",
+    "Другое",
+    "Аренда"
+   ]
+  },
+  "Clash Royale": {
+   "banner": "bclashroyale",
+   "card": "cclashroyale",
+   "type": "amount",
+   "aspect": 1.3333,
+   "title": "Акции Clash Royale",
+   "idFields": [
+    "Почта Supercell ID"
+   ],
+   "selects": [
+    {
+     "label": "Особая акция",
+     "options": [
+      "Pass Royale"
+     ]
+    }
+   ],
+   "noQty": true,
+   "tabs": [
+    "Акции",
+    "Аккаунты",
+    "Гемы",
+    "Буст",
+    "Другое",
+    "Промоакции",
+    "Услуги"
+   ],
+   "options": [
+    "Pass Royale"
+   ],
+   "prices": [
+    1199
+   ]
+  }
+ }
+}
