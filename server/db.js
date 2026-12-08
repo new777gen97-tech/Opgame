@@ -1,4 +1,4 @@
-// Хранилище на диске: один JSON-файл (data/db.json). Запись атомарная: во временный файл, затем rename.
+
 const fs = require('fs')
 const path = require('path')
 

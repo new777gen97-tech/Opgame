@@ -1,5 +1,4 @@
-// Админка владельца: http://localhost:4000/admin  (пароль — ADMIN_KEY из server/.env)
-// Страница лежит в server/admin/index.html, API — /admin-api/*
+
 const path = require('path')
 const crypto = require('crypto')
 
